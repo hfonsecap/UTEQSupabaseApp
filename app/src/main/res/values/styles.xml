@@ -1,0 +1,14 @@
+<resources>
+    <!-- Botón verde institucional del menú principal -->
+    <style name="BotonMenu" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:layout_marginBottom">14dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/uteq_verde_boton</item>
+        <item name="cornerRadius">30dp</item>
+    </style>
+</resources>

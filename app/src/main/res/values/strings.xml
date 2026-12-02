@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">UTEQ Informativo</string>
+    <string name="menu_titulo">Información institucional</string>
+    <string name="btn_noticias">Noticias UTEQ</string>
+    <string name="btn_videos">Resúmenes Semanales (YouTube)</string>
+    <string name="btn_revistas">Revista Mensual UTEQ</string>
+    <string name="pie">UTEQ 2026</string>
+    <string name="revista_header">Revista Mensual\nUTEQ</string>
+    <string name="cargando">Cargando…</string>
+    <string name="sin_datos">No hay registros para mostrar</string>
+    <string name="ver_revista">Ver revista</string>
+</resources>

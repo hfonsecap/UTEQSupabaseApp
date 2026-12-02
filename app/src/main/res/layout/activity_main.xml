@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp">
+
+    <ImageView
+        android:layout_width="160dp"
+        android:layout_height="100dp"
+        android:layout_marginBottom="28dp"
+        android:contentDescription="@string/app_name"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo_uteq_texto" />
+
+    <Button
+        android:id="@+id/btnNoticias"
+        style="@style/BotonMenu"
+        android:text="@string/btn_noticias" />
+
+    <Button
+        android:id="@+id/btnVideos"
+        style="@style/BotonMenu"
+        android:text="@string/btn_videos" />
+
+    <Button
+        android:id="@+id/btnRevistas"
+        style="@style/BotonMenu"
+        android:text="@string/btn_revistas" />
+</LinearLayout>
